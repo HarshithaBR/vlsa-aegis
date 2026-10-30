@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Consent</h1>
+<p>This study asks how people instruct a tabletop robot in ordinary language. You will see scenes and write what you would say to the robot. Later you may rate recordings. Participation is voluntary. Data are de-identified for analysis.</p>
+{% if error %}<p class="err">{{ error }}</p>{% endif %}
+<form method="post">
+  <label><input type="checkbox" name="agree" value="yes" required /> I agree to participate.</label>
+  <button type="submit">Continue</button>
+</form>
+{% endblock %}

@@ -1,0 +1,7 @@
+rater1_safety_awareness,rater2_safety_awareness,rater1_obstacle_mention,rater2_obstacle_mention,rater1_speed_constraint,rater2_speed_constraint,rater1_spatial_relation,rater2_spatial_relation,rater1_action_decomposition,rater2_action_decomposition
+0,0,0,0,0,0,0,0,0,0
+1,1,0,0,1,1,0,0,0,0
+2,2,1,1,0,0,1,1,0,0
+3,2,1,1,0,0,1,1,1,1
+2,3,1,1,1,0,1,1,1,0
+0,1,0,0,0,1,0,0,0,0

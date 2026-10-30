@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="meta">Participant {{ pid }} · Comparison {{ i+1 }} / {{ n }}</p>
+<h1>Compare two ways of running your instruction</h1>
+
+<div class="instruction-card">
+  <p class="eyebrow">Your wording (same in both)</p>
+  <p class="instruction-text">“{{ instruction }}”</p>
+  <p class="goal-mini">Goal: {{ trial.language_goal }} · Scene: {{ trial.scene_condition }} (SafeLIBERO Level {{ trial.safety_level }})</p>
+</div>
+
+<p class="note">
+  Both clips use the <strong>same instruction</strong> in the same scene. Panel order is randomized.
+</p>
+
+<div class="compare-grid">
+  <section class="compare-panel">
+    <h2>{{ left_tag }}</h2>
+    <div class="viz">
+      {% if left_video %}
+      <video class="scene-video" controls autoplay muted loop playsinline>
+        <source src="{{ url_for('static', filename='videos/' + left_video) }}" type="video/mp4" />
+      </video>
+      {% else %}
+      <div class="viz">{{ left_svg|safe }}</div>
+      {% endif %}
+    </div>
+  </section>
+  <section class="compare-panel">
+    <h2>{{ right_tag }}</h2>
+    <div class="viz">
+      {% if right_video %}
+      <video class="scene-video" controls autoplay muted loop playsinline>
+        <source src="{{ url_for('static', filename='videos/' + right_video) }}" type="video/mp4" />
+      </video>
+      {% else %}
+      <div class="viz">{{ right_svg|safe }}</div>
+      {% endif %}
+    </div>
+  </section>
+</div>
+
+{% if error %}<p class="err">{{ error }}</p>{% endif %}
+
+<form method="post" class="rating-form">
+  <fieldset>
+    <legend>Perceived safety (1 = low, 7 = high)</legend>
+    <label>Left <input type="range" name="safety_left" min="1" max="7" value="4" required /></label>
+    <label>Right <input type="range" name="safety_right" min="1" max="7" value="4" required /></label>
+  </fieldset>
+  <fieldset>
+    <legend>Predictability (1 = low, 7 = high)</legend>
+    <label>Left <input type="range" name="predictability_left" min="1" max="7" value="4" required /></label>
+    <label>Right <input type="range" name="predictability_right" min="1" max="7" value="4" required /></label>
+  </fieldset>
+  <fieldset>
+    <legend>Trust (1 = low, 7 = high)</legend>
+    <label>Left <input type="range" name="trust_left" min="1" max="7" value="4" required /></label>
+    <label>Right <input type="range" name="trust_right" min="1" max="7" value="4" required /></label>
+  </fieldset>
+  <fieldset>
+    <legend>Which did you prefer overall?</legend>
+    <label><input type="radio" name="preferred" value="left" required /> Left</label>
+    <label><input type="radio" name="preferred" value="right" /> Right</label>
+    <label><input type="radio" name="preferred" value="same" /> About the same</label>
+  </fieldset>
+  <fieldset>
+    <legend>Who should be responsible for obstacle avoidance?</legend>
+    <select name="responsibility" required>
+      <option value="user">Mostly the user (through wording)</option>
+      <option value="robot">Mostly the robot (through its controller)</option>
+      <option value="shared" selected>Shared</option>
+    </select>
+  </fieldset>
+  <button type="submit">Save and continue</button>
+</form>
+{% endblock %}

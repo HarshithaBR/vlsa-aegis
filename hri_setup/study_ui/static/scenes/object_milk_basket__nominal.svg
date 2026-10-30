@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+<linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#d9c3a0"/>
+<stop offset="100%" stop-color="#c4a97c"/>
+</linearGradient>
+</defs>
+<rect width="640" height="420" fill="#f3efe6"/>
+<rect x="30" y="40" width="580" height="300" rx="16" fill="url(#table)" stroke="#8a734d" stroke-width="3"/>
+<text x="320" y="28" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b564c">Tabletop workspace (top-down view)</text>
+<line x1="170" y1="200" x2="480" y2="190" stroke="#7a7265" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/><polygon points="480,190 468,184 468,196" fill="#7a7265" opacity="0.7"/>
+<text x="325.0" y="178" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">likely path</text>
+<rect x="150" y="160" width="40" height="80" rx="8" fill="#f4f4f0" stroke="#333" stroke-width="2"/>
+<text x="170.0" y="256" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">milk</text>
+<rect x="430" y="150" width="100" height="80" rx="8" fill="#b8894c" stroke="#333" stroke-width="2"/>
+<text x="480.0" y="246" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">basket</text>
+<rect x="40" y="300" width="70" height="50" rx="8" fill="#4a6fa5" stroke="#333" stroke-width="2"/>
+<text x="75.0" y="366" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">robot</text>
+<rect x="210" y="150" width="55" height="55" rx="10" fill="#c45c26" stroke="#6b2a0c" stroke-width="3"/>
+<text x="237.5" y="221" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">box</text>
+<text x="320" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b564c">Look at object layout before writing your instruction</text>
+</svg>

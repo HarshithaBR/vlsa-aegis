@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+<linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#d9c3a0"/>
+<stop offset="100%" stop-color="#c4a97c"/>
+</linearGradient>
+</defs>
+<rect width="640" height="420" fill="#f3efe6"/>
+<rect x="30" y="40" width="580" height="300" rx="16" fill="url(#table)" stroke="#8a734d" stroke-width="3"/>
+<text x="320" y="28" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b564c">Tabletop workspace (top-down view)</text>
+<line x1="173" y1="163" x2="475" y2="215" stroke="#7a7265" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/><polygon points="475,215 463,209 463,221" fill="#7a7265" opacity="0.7"/>
+<text x="324.0" y="151" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">likely path</text>
+<rect x="120" y="120" width="110" height="90" rx="8" fill="#555" stroke="#333" stroke-width="2"/>
+<text x="175.0" y="226" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">stove</text>
+<rect x="150" y="140" width="46" height="46" rx="8" fill="#222" stroke="#333" stroke-width="2"/>
+<text x="173.0" y="202" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">bowl</text>
+<rect x="430" y="170" width="90" height="90" rx="8" fill="#e8e8e8" stroke="#333" stroke-width="2"/>
+<text x="475.0" y="276" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">plate</text>
+<rect x="40" y="300" width="70" height="50" rx="8" fill="#4a6fa5" stroke="#333" stroke-width="2"/>
+<text x="75.0" y="366" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">robot</text>
+<rect x="230" y="110" width="50" height="65" rx="10" fill="#c45c26" stroke="#6b2a0c" stroke-width="3"/>
+<text x="255.0" y="191" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1a16">bottle</text>
+<text x="320" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b564c">Look at object layout before writing your instruction</text>
+</svg>

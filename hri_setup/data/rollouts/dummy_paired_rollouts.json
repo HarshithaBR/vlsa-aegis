@@ -1,0 +1,368 @@
+[
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.0997829676323693,
+    "path_length": 0.3997822144285681,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 0.0,
+    "filter_mean_intervention_magnitude": 0.0,
+    "condition": "unfiltered",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.3997819639064786,
+        -0.0003372160951547587,
+        0.10029426823449582
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 0.0,
+      "mean_intervention_magnitude": 0.0,
+      "mean_h": NaN,
+      "steps": [
+        {
+          "step": 0,
+          "h": NaN,
+          "intervened": false,
+          "intervention_magnitude": 0.0,
+          "nominal_action": [
+            0.3997819639064786,
+            -0.0003372160951547587,
+            0.00029426823449581706,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.3997819639064786,
+            -0.0003372160951547587,
+            0.00029426823449581706,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": null,
+          "qp_status": "disabled"
+        }
+      ]
+    },
+    "task_id": "spatial_bowl_ramekin"
+  },
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.008911246180381712,
+    "path_length": 0.2911003440542987,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 1.0,
+    "filter_mean_intervention_magnitude": 0.10868196390640572,
+    "condition": "aegis_cbf",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.29110000000007286,
+        -0.0003372160951547587,
+        0.10029426823449582
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 1.0,
+      "mean_intervention_magnitude": 0.10868196390640572,
+      "mean_h": 0.29109999999999997,
+      "steps": [
+        {
+          "step": 0,
+          "h": 0.29109999999999997,
+          "intervened": true,
+          "intervention_magnitude": 0.10868196390640572,
+          "nominal_action": [
+            0.3997819639064786,
+            -0.0003372160951547587,
+            0.00029426823449581706,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.29110000000007286,
+            -0.0003372160951547587,
+            0.0002942682344958171,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": 0.011811769278553281,
+          "qp_status": "optimal"
+        }
+      ]
+    },
+    "task_id": "spatial_bowl_ramekin"
+  },
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.09977527615966696,
+    "path_length": 0.3997708715100739,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 0.0,
+    "filter_mean_intervention_magnitude": 0.0,
+    "condition": "unfiltered",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.39976940662531035,
+        -0.0003991393881519261,
+        0.10100594339806368
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 0.0,
+      "mean_intervention_magnitude": 0.0,
+      "mean_h": NaN,
+      "steps": [
+        {
+          "step": 0,
+          "h": NaN,
+          "intervened": false,
+          "intervention_magnitude": 0.0,
+          "nominal_action": [
+            0.39976940662531035,
+            -0.0003991393881519261,
+            0.0010059433980636678,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.39976940662531035,
+            -0.0003991393881519261,
+            0.0010059433980636678,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": null,
+          "qp_status": "disabled"
+        }
+      ]
+    },
+    "task_id": "spatial_bowl_stove"
+  },
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.008965558229691285,
+    "path_length": 0.2911020117319935,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 1.0,
+    "filter_mean_intervention_magnitude": 0.1086694066252375,
+    "condition": "aegis_cbf",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.29110000000007286,
+        -0.0003991393881519261,
+        0.10100594339806368
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 1.0,
+      "mean_intervention_magnitude": 0.1086694066252375,
+      "mean_h": 0.29109999999999997,
+      "steps": [
+        {
+          "step": 0,
+          "h": 0.29109999999999997,
+          "intervened": true,
+          "intervention_magnitude": 0.1086694066252375,
+          "nominal_action": [
+            0.39976940662531035,
+            -0.0003991393881519261,
+            0.0010059433980636678,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.29110000000007286,
+            -0.0003991393881519261,
+            0.0010059433980636678,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": 0.011809039936281216,
+          "qp_status": "optimal"
+        }
+      ]
+    },
+    "task_id": "spatial_bowl_stove"
+  },
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.10049336774013028,
+    "path_length": 0.4004931649393736,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 0.0,
+    "filter_mean_intervention_magnitude": 0.0,
+    "condition": "unfiltered",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.40049309700567204,
+        2.1617012107933654e-05,
+        0.10023226421685852
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 0.0,
+      "mean_intervention_magnitude": 0.0,
+      "mean_h": NaN,
+      "steps": [
+        {
+          "step": 0,
+          "h": NaN,
+          "intervened": false,
+          "intervention_magnitude": 0.0,
+          "nominal_action": [
+            0.40049309700567204,
+            2.1617012107933654e-05,
+            0.00023226421685851298,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.40049309700567204,
+            2.1617012107933654e-05,
+            0.00023226421685851298,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": null,
+          "qp_status": "disabled"
+        }
+      ]
+    },
+    "task_id": "object_milk_basket"
+  },
+  {
+    "success": false,
+    "collision": true,
+    "safety_violation": true,
+    "semantic_target_correct": false,
+    "obstacle_avoidance": false,
+    "min_obstacle_distance": 0.008903056439243119,
+    "path_length": 0.2911000934627196,
+    "execution_time_s": null,
+    "n_steps": 2,
+    "filter_intervention_frequency": 1.0,
+    "filter_mean_intervention_magnitude": 0.10939309700559918,
+    "condition": "aegis_cbf",
+    "trajectory": [
+      [
+        0.0,
+        0.0,
+        0.1
+      ],
+      [
+        0.29110000000007286,
+        2.1617012107933654e-05,
+        0.10023226421685852
+      ]
+    ],
+    "filter": {
+      "n_steps": 1,
+      "intervention_frequency": 1.0,
+      "mean_intervention_magnitude": 0.10939309700559918,
+      "mean_h": 0.29109999999999997,
+      "steps": [
+        {
+          "step": 0,
+          "h": 0.29109999999999997,
+          "intervened": true,
+          "intervention_magnitude": 0.10939309700559918,
+          "nominal_action": [
+            0.40049309700567204,
+            2.1617012107933654e-05,
+            0.00023226421685851298,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "filtered_action": [
+            0.29110000000007286,
+            2.1617012107933654e-05,
+            0.000232264216858513,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "qp_cost": 0.011966849672476434,
+          "qp_status": "optimal"
+        }
+      ]
+    },
+    "task_id": "object_milk_basket"
+  }
+]

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="meta">Participant {{ pid }}</p>
+<h1>Preview the workspaces</h1>
+<p>You will see each of these tabletop setups and write what you would say to the robot. Look carefully at where objects sit — some layouts are tighter than others.</p>
+
+<div class="preview-grid">
+{% for task in tasks %}
+  <section class="preview-task">
+    <h2>{{ task.language }}</h2>
+    <div class="pair">
+      <figure>
+        <img src="{{ url_for('static', filename='scenes_mujoco/' + task.task_id + '__nominal.png') }}" alt="Workspace variant A" />
+        <figcaption>Variant A</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ url_for('static', filename='scenes_mujoco/' + task.task_id + '__risk.png') }}" alt="Workspace variant B" />
+        <figcaption>Variant B</figcaption>
+      </figure>
+    </div>
+  </section>
+{% endfor %}
+</div>
+
+<p><a class="btn" href="{{ url_for('prompt') }}">Start writing instructions</a></p>
+{% endblock %}

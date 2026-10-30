@@ -1,0 +1,37 @@
+# Python / envs
+.aegis_venv/
+.safelibero_venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Runtime / logs
+MUJOCO_LOG.TXT
+*.log
+.h5py_cache/
+
+# Local study data (participant responses)
+hri_setup/data/prompts/*_responses.json
+hri_setup/data/prompts/*_schedule.json
+
+# Optional large caches
+safelibero/libero/datasets/
+*.mp4.bak
+_smoke.mp4
+
+# Generated finetune data and adapter weights
+results/cbf_positive_lora/data/*.npz
+results/cbf_positive_lora/adapter/
+
+.ipynb_checkpoints/

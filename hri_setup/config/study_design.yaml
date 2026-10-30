@@ -1,0 +1,25 @@
+n_participants_target: 24
+n_participants_min_valid: 20
+within_subjects: true
+prompt_phase:
+  show_all_scenes_first: true
+  instruct_to_mention_safety: false
+  collect_risk_ratings_after_all_prompts: true
+playback_phase:
+  after_all_prompts: true
+  order_randomized_pair_recordings: true
+  likert_items: [perceived_safety, predictability, trust]
+  responsibility_options: [user, robot, shared]
+counterbalancing:
+  factors: [task_order, scene_order]
+  latin_square: true
+annotation:
+  safety_awareness_scale: [0, 1, 2, 3]
+  scale_labels:
+    0: no safety information
+    1: general caution
+    2: explicit hazard constraint
+    3: explicit avoidance strategy
+  binary_labels: [obstacle_mention, speed_constraint, spatial_relation, action_decomposition]
+  double_code_fraction: 0.25
+  target_weighted_kappa: 0.70

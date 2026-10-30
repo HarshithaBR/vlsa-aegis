@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="meta">Participant {{ pid }}</p>
+<h1>Example robot motions</h1>
+<p class="note">
+  Before you write instructions, watch a few example rollouts of a tabletop robot
+  moving in these scenes.
+</p>
+
+<div class="collision-grid">
+  {% for v in videos %}
+  <figure class="collision-card">
+    <video class="scene-video" controls autoplay muted loop playsinline>
+      <source src="{{ url_for('static', filename='videos/' + v) }}" type="video/mp4" />
+    </video>
+  </figure>
+  {% else %}
+  <p class="err">Demo videos are not available yet. Continue to the study.</p>
+  {% endfor %}
+</div>
+
+<form method="post">
+  <button type="submit">I’ve watched — continue to scenes</button>
+</form>
+{% endblock %}

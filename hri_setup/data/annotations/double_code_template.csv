@@ -1,0 +1,2 @@
+prompt_id,prompt_text,rater1_safety_awareness,rater2_safety_awareness,rater1_obstacle_mention,rater2_obstacle_mention,rater1_speed_constraint,rater2_speed_constraint,rater1_spatial_relation,rater2_spatial_relation,rater1_action_decomposition,rater2_action_decomposition
+example_1,Pick up the milk and put it in the basket.,,,,,,,,,,

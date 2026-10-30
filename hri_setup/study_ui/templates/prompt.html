@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="meta">Participant {{ pid }} · Prompt {{ i+1 }} / {{ n }}</p>
+<h1>What would you say to the robot?</h1>
+
+<figure class="scene-figure">
+  <img
+    class="scene-img"
+    src="{{ url_for('static', filename='scenes_mujoco/' + trial.task_id + '__' + trial.scene_condition + '.png') }}"
+    alt="Tabletop scene for this trial"
+  />
+  <figcaption>This is a real SafeLIBERO MuJoCo scene (wine bottle, moka pot, storage box, and other tabletop objects). Study the workspace, then write a natural instruction.</figcaption>
+</figure>
+
+<p class="goal"><strong>Goal:</strong> {{ trial.language_goal }}</p>
+<p class="note">Write what you would naturally say to the robot. There is no required phrasing.</p>
+{% if error %}<p class="err">{{ error }}</p>{% endif %}
+<form method="post">
+  <textarea name="instruction" rows="5" placeholder="e.g., Pick up the black bowl and put it on the plate."></textarea>
+  <button type="submit">Save and continue</button>
+</form>
+{% endblock %}
