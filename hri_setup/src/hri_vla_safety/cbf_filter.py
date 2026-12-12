@@ -54,8 +54,15 @@ class AEGISCBFFilter:
 
     alpha: float = 10.0
     enable: bool = True
+    # Upstream AEGIS keeps the separating direction z as a state and integrates
+    # it with the QP's u_z (main/main_aegis.py:343-346). Re-deriving z from the
+    # centres every step discards u_z, and the barrier can then be violated
+    # (see scripts/test_cbf_leak.py). Default False keeps the original port.
+    integrate_z: bool = False
+    dt: float = 0.05
     logs: list[FilterStepLog] = field(default_factory=list)
     _step: int = 0
+    _z: Any = None
 
     def __post_init__(self) -> None:
         self._utils = _ensure_utils_importable()
@@ -63,6 +70,7 @@ class AEGISCBFFilter:
     def reset(self) -> None:
         self.logs.clear()
         self._step = 0
+        self._z = None
 
     def filter_action(
         self,
@@ -96,7 +104,7 @@ class AEGISCBFFilter:
             return action
 
         if z is None:
-            z = p_obs - p_ee
+            z = self._z if (self.integrate_z and self._z is not None) else p_obs - p_ee
         z = z / (np.linalg.norm(z) + 1e-12)
 
         a_v, a_omega, a_uz, h, mu_row = self._utils.compute_h_coeffs_3d(
@@ -121,6 +129,10 @@ class AEGISCBFFilter:
         prob.solve(solver=cp.OSQP)
 
         status = str(prob.status)
+        if self.integrate_z:
+            u_z = u_z_nom if u.value is None else u.value[6:]
+            z_next = z + (np.eye(3) - np.outer(z, z)) @ u_z * self.dt
+            self._z = z_next / (np.linalg.norm(z_next) + 1e-12)
         if u.value is None:
             filtered = action.copy()
             cost = None

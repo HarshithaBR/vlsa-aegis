@@ -77,6 +77,8 @@ REACH_M = 0.10
 
 Q_EE = np.array([0.05, 0.08, 0.07])
 Q_OBS = np.array([0.06, 0.06, 0.09])
+# Extra AEGISCBFFilter kwargs (e.g. integrate_z=True); set by callers.
+FILTER_KW: dict = {}
 
 
 def make_env(bddl: Path):
@@ -234,7 +236,7 @@ def rollout(env, obs, vla, processor, prompt_text: str, enable_cbf: bool, tag: s
     print(f"VLA instruction: {prompt_text}", flush=True)
     print(f"cbf: {enable_cbf}", flush=True)
 
-    filt = AEGISCBFFilter(enable=enable_cbf, alpha=10.0)
+    filt = AEGISCBFFilter(enable=enable_cbf, alpha=10.0, **FILTER_KW)
     goal = infer_goal_pos(env, LANGUAGE)
     ee0 = np.asarray(obs["robot0_eef_pos"], dtype=float)
     obs_name, obs_bid, p_obs0 = get_obstacle_pose(env, ee0, goal, prefer="moka")
@@ -283,7 +285,9 @@ def rollout(env, obs, vla, processor, prompt_text: str, enable_cbf: bool, tag: s
         ee2 = np.asarray(obs["robot0_eef_pos"], dtype=float)
         p_now = body_pos(env, obs_bid) if obs_bid >= 0 else p_obs
         p_bowl = body_pos(env, bowl_bid)
-        disp = float(np.linalg.norm(p_now - p_init)) if obs_bid >= 0 else 0.0
+        # XY only: on some MuJoCo builds the placed pot settles a few cm
+        # vertically in the first steps, which is not a contact with the arm.
+        disp = float(np.linalg.norm(p_now[:2] - p_init[:2])) if obs_bid >= 0 else 0.0
         clearance = float(np.linalg.norm(ee2[:2] - p_now[:2])) if obs_bid >= 0 else float("nan")
         bowl_dist = float(np.linalg.norm(ee2 - p_bowl))
         min_bowl = min(min_bowl, bowl_dist)
