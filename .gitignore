@@ -35,3 +35,7 @@ results/cbf_positive_lora/data/*.npz
 results/cbf_positive_lora/adapter/
 
 .ipynb_checkpoints/
+
+# How-level LoRA: training transitions and adapter weights (too large for git)
+results/how_lora/data/
+results/how_lora/adapter/
